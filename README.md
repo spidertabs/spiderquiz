@@ -16,6 +16,10 @@
       <img src="screenshots/create.png" width="220"/><br/>
       <b>Create Deck</b>
     </td>
+  <td align="center">
+      <img src="screenshots/start_quiz.png" width="220"/><br/>
+      <b>Start Quiz</b>
+    </td>
   </tr>
 </table>
 
